@@ -1,0 +1,46 @@
+.border-glow-card {
+  --edge-proximity: 0;
+  --cursor-angle: 45deg;
+  --edge-sensitivity: 30;
+  --color-sensitivity: calc(var(--edge-sensitivity) + 20);
+  --border-radius: 16px;
+  --glow-padding: 40px;
+  --cone-spread: 25;
+
+  position: relative;
+  border-radius: var(--border-radius);
+  isolation: isolate;
+  transform: translateZ(0.01px);
+  display: grid;
+  border: none;
+  background: transparent;
+  overflow: visible;
+}
+
+.border-glow-card::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--glow-padding));
+  border-radius: calc(var(--border-radius) + var(--glow-padding));
+  background: conic-gradient(
+    from calc(var(--cursor-angle) - calc(var(--cone-spread) * 1deg))
+    at var(--edge-proximity-x, 50%) var(--edge-proximity-y, 50%),
+    transparent 0deg,
+    var(--glow-color-60, transparent),
+    var(--glow-color, hsl(40deg 80% 80% / 60%)),
+    var(--glow-color-60, transparent),
+    transparent calc(var(--cone-spread) * 2deg)
+  );
+  z-index: -1;
+  opacity: var(--edge-proximity);
+  transition: opacity 0.3s ease;
+}
+
+.border-glow-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--border-radius);
+  background: inherit;
+  z-index: -1;
+}
