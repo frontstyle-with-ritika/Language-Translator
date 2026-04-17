@@ -1,16 +1,44 @@
-# React + Vite
+# 🌍 Language Translator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time language translation web application built using React, Tailwind CSS, and Google Translate API. This app allows users to translate text instantly between multiple languages with a clean and responsive interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* 🌐 Translate text between multiple languages
+* ⚡ Real-time API-based translation
+* 🔄 Dynamic UI updates using React hooks
+* 📱 Fully responsive design with Tailwind CSS
+* 🎯 Simple and user-friendly interface
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React (Vite)
+* JavaScript
+* Tailwind CSS
+* Google Translate API
+* React Hooks (useState, useEffect)
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/frontstyle-with-ritika/Language-Translator.git
+cd Language-Translator
+npm install
+npm run dev
+```
+
+## 📸 Preview
+
+<img width="1882" height="869" alt="image" src="https://github.com/user-attachments/assets/c1d3418b-7a0a-47fb-ad35-39dcd028e19e" />
+
+
+## 🎯 Learning Outcomes
+
+* Integrated third-party APIs (Google Translate API)
+* Practiced asynchronous data handling in React
+* Improved state management using hooks
+* Built responsive UI using Tailwind CSS
+
+## 👩‍💻 Author
+
+Ritika Rastogi
